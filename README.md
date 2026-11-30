@@ -1,16 +1,15 @@
-## Hi there 👋
+# Hi, I'm Arsen 👋
 
-<!--
-**Senchhhh/Senchhhh** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Radiophysics student at Yerevan State University and laboratory assistant at the Institute of Applied Problems of Physics.
 
-Here are some ideas to get you started:
+## What I work on
+- 🔬 Control software for a THz imaging setup (camera, rotation stage, THz source), written in Python
+- 📊 Processing of XRF measurement data
+- 🧪 Interested in software quality and testing (QA)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Tools
+Python · Git
+
+## Contact
+📍 Yerevan, Armenia
+✉️ your-email@example.com
